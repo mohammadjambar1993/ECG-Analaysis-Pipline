@@ -2,7 +2,7 @@
 """
 Created on Tue Feb  7 23:19:00 2023
 
-@author: glori
+@author: Mohammad
 """
 import numpy as np
 import matplotlib.pyplot as plt
