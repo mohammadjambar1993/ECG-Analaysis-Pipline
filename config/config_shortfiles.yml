@@ -1,0 +1,18 @@
+settings:
+
+    testpath: G:\Shared drives\RD2 - TECHNOLOGY DEVELOPMENT - 2022\RD2.6 Motion Artefact\Reports and Presentations\Moisturizer testing\Data\02 12 2023 (tests 5-8)\
+    datapath: G:\Shared drives\RD2 - TECHNOLOGY DEVELOPMENT - 2022\RD2.6 Motion Artefact\Reports and Presentations\Moisturizer testing\Data\02 12 2023 (tests 5-8)\Raw\ 
+    IDs : [""]
+    dates : [""]
+    res_path: "/Results/"
+    fs: 320
+    version: "devtool"
+    plot_flags: {"ecg":False, "freq":True, "template":False, "peak_mets": True}
+    check_missing_flag: False
+    per_min: [0.5]
+    freq_sqis: ["FreqSNR", "pSQI", "iorSQI", "basSQI"]
+    freq_calc_win: 30
+    peak_sqis: ['median_beat', 'dif_beat', 'rpeak2trough_amp', 'SNR_peak', 'SNR_rmse', 'thresh_peaks']
+    peak_calc_win: 0
+    
+    

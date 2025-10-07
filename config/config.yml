@@ -1,0 +1,14 @@
+settings:
+    datapath: G:\Shared drives\RD2 - TECHNOLOGY DEVELOPMENT - 2022\RD2.3. Datascience\ECG\AFib_detection_project\All_data\Original_data\SKiin_24h_data\data_9Nov
+    path: "./Example_results/"
+    fs: 320
+    version: "default"
+    plot_flags: {"ecg":False, "freq":True, "template":True, "peak_mets": True}
+    check_missing_flag: False
+    per_min: [0.5, 10, 60]
+    freq_sqis: ["FreqSNR", "pSQI", "iorSQI", "basSQI"]
+    freq_calc_win: 30
+    peak_sqis: ['median_beat', 'dif_beat', 'rpeak2trough_amp', 'SNR_peak', 'SNR_rmse', 'thresh_peaks']
+    peak_calc_win: 30
+    
+    

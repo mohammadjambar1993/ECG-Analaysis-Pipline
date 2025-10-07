@@ -1,0 +1,48 @@
+folders:
+    # folder: G:\Shared drives\RD2 - TECHNOLOGY DEVELOPMENT - 2022\RD2.6 Motion Artefact\Data\28. Dir moist + one size down\
+    # folder: G:\Shared drives\RD2 - TECHNOLOGY DEVELOPMENT - 2022\RD2.6 Motion Artefact\Data\35. RDR424 24hr Moisturizer Study\
+    # folder: G:\Shared drives\RD2 - TECHNOLOGY DEVELOPMENT - 2022\RD2.6 Motion Artefact\Data\36. RDR435 Trace Yarn Comparison\
+    folder: G:\Shared drives\RD2 - TECHNOLOGY DEVELOPMENT - 2023\RD2.6 Motion Artefact\Data\2. RDR347 TPE CB LongTerm Test\
+
+    datarootpath: "/data/"
+    log_folder: "/24hr logs/"
+    results_path : "/results_multiday/"
+    sections_folder : "/sections/"
+    save_path : " data/processed_multiday2/"
+    datapath : " data/ECG/"
+
+    # folder: G:\\.shortcut-targets-by-id\\10xsbex8cyWc2v2Rp4Jx4LGTtNckV3nri\\Backend ECG files
+    # datarootpath: "/"
+    # log_folder: "/24hr logs/"
+    # results_path : "\\results_multiday"
+    # sections_folder : "/sections/"
+    # save_path : "/processed_multiday/"
+    # datapath : "/ECG/"
+
+settings:
+    fs: 320
+    num_ch: 3
+    len_ecg : 0 # minutes
+    buffer_start : 0 # minutes
+    buffer_end : 0 # minutes
+    pre_cut : 1 # seconds
+    post_cut : 1 # seconds
+    gap_size : 5 # seconds
+    IDs : ["ID01"]
+    # IDs: ["ID04" "ID03","ID04","ID05",]
+    #IDs : ["RD404-04","RD404-07","RD404-09","RD404-10"]
+    read_sections : False
+    start_day : 22
+    end_day : 24
+
+    calc : True
+    cut_data : False
+    plot_flag : {"segments": False, "5min_per_hour": True, "metrics": True}
+    first_pass : False
+    set_startend : False
+
+    per_min: [0.5, 10, 60]
+    freq_sqis: ["FreqSNR", "pSQI", "iorSQI", "basSQI"]
+    freq_calc_win: 30
+    peak_sqis: ['median_beat', 'dif_beat', 'rpeak2trough_amp', 'SNR_peak', 'SNR_rmse', 'thresh_peaks', bl_noise_beats]
+    peak_calc_win: 30

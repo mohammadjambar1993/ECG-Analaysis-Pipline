@@ -1,0 +1,40 @@
+folders:
+    # folder: G:\Shared drives\RD2 - TECHNOLOGY DEVELOPMENT - 2022\RD2.6 Motion Artefact\Data\35. RDR424 24hr Moisturizer Study\
+    folder: G:\Shared drives\RD2 - TECHNOLOGY DEVELOPMENT - 2023\RD2.6 Motion Artefact\Data\2. RDR347 TPE CB LongTerm Test\
+    datarootpath: "/data/"
+    log_folder: "/timestamp_logs/"
+    results_path : "/results2/"
+    sections_folder : "/sections/"
+    save_path : " data/processed2/"
+    datapath : " data/ECG/"
+
+settings:
+    fs: 320
+    num_ch: 3
+    len_ecg : 5 # minutes
+    buffer_start : 6 # minutes
+    buffer_end : 6 # minutes
+    pre_cut : 1 # seconds
+    post_cut : 1 # seconds
+    gap_size : 5 # seconds
+    IDs : ["ID01"]
+    band_order : ["tpe_bottom","tpe_top","tpe_bottom","tpe_bottom","tpe_top","tpe_top","control","tpe"] #
+    # band_order : ["tpe_top","tpe_bottom","tpe_bottom","tpe_bottom","tpe_top","tpe_top","control","tpe"] #ID06
+
+
+
+    day_order : ["pre_morning_","swap_pre_morning_","post_morning_","3hr_morning_","post_afternoon_","3hr_afternoon_","full_day1_","full_day2_"]
+
+
+
+    calc : True
+    plot_flag : {"segments": True, "5min_per_hour": False, "metrics": False}
+    read_sections : True
+    cut_data : True
+
+    per_min: [0.5, 10, 60]
+    freq_sqis: ["FreqSNR", "pSQI", "iorSQI", "basSQI"]
+    freq_calc_win: 30
+    peak_sqis: ['median_beat', 'dif_beat', 'rpeak2trough_amp', 'SNR_peak', 'SNR_rmse', 'thresh_peaks']
+    peak_calc_win: 30
+    

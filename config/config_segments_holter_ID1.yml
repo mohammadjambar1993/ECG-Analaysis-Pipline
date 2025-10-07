@@ -1,0 +1,61 @@
+folders:
+    folder: G:\Shared drives\RD3 - MYANT PROJECTS - 2022\RD3.1. Skiin Gen1\RD3.1.8 MHS Holter\Internal Holter study Dec2022
+    datarootpath: "/skiin ecg data/"
+    log_folder: "/24hr logs/"
+    results_path : "/results/"
+    sections_folder : "/sections/"
+    save_path : " data/processed/"
+    datapath : " data/ECG/"
+
+settings:
+    fs: 320
+    num_ch: 3
+    len_ecg : 6.5 # minutes
+    buffer_start : 6 # minutes
+    buffer_end : 6 # minutes
+    pre_cut : 1 # seconds
+    post_cut : 1 # seconds
+    gap_size : 5 # seconds
+    IDs : ["ID01","ID02","ID03"]
+
+    calc : False
+    plot_flag : True
+    
+    del_ts : {"ID01":
+[1671717800241, 1671717965638, 1671721487063],
+"ID02":[1671582247000, 1671582270000, 1671725541000],
+"ID03":[
+1671632893651,
+1671632893652,
+1671632893653,
+1671632893654,
+1671632893655,
+1671632893656,
+1671633050749,
+1671633050750,
+1671633050751,
+1671633050754,
+1671633926732,
+1671633926733,
+1671633926734,
+1671634372271,
+1671634372272,
+1671634372273,
+1671634877460,
+1671634902563,
+1671634927693,
+1671634952867,
+1671634977966,
+1671635003049,
+1671635028129,
+1671635053285,
+1671635076563,
+1671635100240,
+1671635123247,
+1671635153136,
+1671635417489,
+1671635417490,
+1671635417491,
+1671635417492,
+],
+}

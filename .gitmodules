@@ -1,0 +1,10 @@
+[submodule "Externals/skiin_parsers"]
+	path = Externals/skiin_parsers
+	url = https://github.com/myantandco/skiin_parsers.git
+	branch = main
+	commit = b1860d5cc37f772ecb7e131b395503f86228165a
+[submodule "Externals/skiingen1_1_ABR_peakquality"]
+	path = Externals/skiingen1_1_ABR_peakquality
+	url = https://github.com/myantandco/skiingen1_1_ABR_peakquality.git
+	branch = main
+	commit = 7f5b013cd2b0d1152bd0a2a0a6b7876c43b5380b
